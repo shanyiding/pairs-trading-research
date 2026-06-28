@@ -2,10 +2,6 @@
 
 This project builds a market-neutral pairs trading research pipeline. It downloads historical equity prices, tests whether two stocks have a stable cointegrated relationship, estimates a hedge ratio, creates z-score mean-reversion signals, and backtests the strategy with transaction costs, slippage, and basic risk controls.
 
-## Why this is useful for quant roles
-
-The goal is not to claim a guaranteed profitable strategy. The goal is to demonstrate the quant research workflow: hypothesis formation, statistical testing, rolling estimation, out-of-sample validation, realistic backtesting, and performance analysis.
-
 ## Data source
 
 Start with free daily data from `yfinance`, which pulls historical market data through Yahoo Finance. For a stronger later version, upgrade to Alpaca historical bars or Stooq data.
