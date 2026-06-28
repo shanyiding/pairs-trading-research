@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/pairs_trading/__init__.py
+src/pairs_trading/backtester.py
+src/pairs_trading/cointegration.py
+src/pairs_trading/data_loader.py
+src/pairs_trading/hedge_ratio.py
+src/pairs_trading/performance.py
+src/pairs_trading/signals.py
+src/pairs_trading_system.egg-info/PKG-INFO
+src/pairs_trading_system.egg-info/SOURCES.txt
+src/pairs_trading_system.egg-info/dependency_links.txt
+src/pairs_trading_system.egg-info/top_level.txt
+tests/test_signals.py
